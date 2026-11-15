@@ -164,6 +164,11 @@ Un enfant peut :
 
 > ✕ Mais pas diriger une guerre.
 
+## Saut générationnel 
+
+Lors de l’arrivé d’une nouvelle génération dans la famille, l’ensemble de la famille prend +10 ans
+L’addons de Généalogie prend en charge ce saut générationnel.
+
 # VII. Règles avancées
 
 ## Groupe HRP
