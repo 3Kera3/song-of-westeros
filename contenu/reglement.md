@@ -170,6 +170,11 @@ Lors de l’arrivé d’une nouvelle génération dans la famille, l’ensemble 
 
 L’addons de Généalogie prend en charge ce saut générationnel.
 
+## Roulement des rôles 
+
+Nous demandons au joueur, afin de laisser la possibilité à tous les joueurs d'expérimenté le rp de famille suzeraine, de ne pas enchainé plusieurs personnage de famille suzeraine d'affilé
+Exemple : Je viens de jouer un Stark, je n'enchaîne pas avec un Arryn, je fais du roleplay banneret entre. 
+
 # VII. Règles avancées
 
 ## Groupe HRP
