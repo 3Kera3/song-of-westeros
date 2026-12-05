@@ -191,7 +191,17 @@ Partager entre ses personnages de l'argent, des informations ou des ressources e
 
 ## Limite famille
 
-Les familles ne peuvent pas dépasser **12 personnes** maximum, **10 pour les familles suzeraines**. La quantité pourra être réadaptée selon le nombre de joueurs dans la région et le nombre de soldats de la famille.
+- **♛ | Famille suzeraine :**
+
+Pour une famille suzeraine, la limite de membres dans la famille est de 12. La lignée principale peut avoir maximum 4 enfants. La lignée secondaire maximum 2. La lignée tertiaire et la lignée quaternaire peuvent avoir maximum 1 enfant chacune.
+
+- **♛ | Famille banneret :**
+
+Pour une famille banneret, la limite de membres dans la famille est de 5. La lignée principale peut avoir maximum 4 enfants. La lignée secondaire maximum 2. La lignée tertiaire et la lignée quaternaire peuvent avoir maximum 1 enfant chacune.
+
+- **♛ |Bourgeois, chevaliers, gueux ou autres :**
+
+Pour un cas de figure autre, la limite de membres dans la famille est de 10. La lignée principale a droit à maximum 3 enfants, ensuite la lignée secondaire a droit à maximum 2 enfants et pour finir la lignée tertiaire a droit à maximum un enfant. Les enfants mort-nés ne comptent pas dans la limite d'enfants.
 
 ## Suicide personnage
 
