@@ -174,7 +174,9 @@ L’addons de Généalogie prend en charge ce saut générationnel.
 
 Nous demandons au joueur, afin de laisser la possibilité à tous les joueurs d'expérimenté le rp de famille suzeraine, de ne pas enchainé plusieurs personnage de famille suzeraine d'affilé
 
-Exemple : Je viens de jouer un Stark, je n'enchaîne pas avec un Arryn, je fais du roleplay banneret entre. 
+Exemple : Je viens de jouer un Stark, je n'enchaîne pas avec un Arryn, je fais du roleplay banneret entre.
+
+De même, vous ne pouvez pas jouer ou vous marier avec la même personne deux fois d’affilée.
 
 # VII. Règles avancées
 
