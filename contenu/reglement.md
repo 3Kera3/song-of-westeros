@@ -172,11 +172,17 @@ L’addons de Généalogie prend en charge ce saut générationnel.
 
 ## Roulement des rôles 
 
-Nous demandons au joueur, afin de laisser la possibilité à tous les joueurs d'expérimenté le rp de famille suzeraine, de ne pas enchainé plusieurs personnage de famille suzeraine d'affilé
+Nous demandons au joueur, afin de laisser la possibilité à tous les joueurs d'expérimenté le rp de famille suzeraine, de ne pas enchainé plusieurs personnage de famille suzeraine d'affilé,
+
+Il en va de même pour le conseil restreint, un seigneuur suzerain par exemple ne peut pas y acceder car : 
+- Il est le principale acteur de sa région pour la faire vivre.
+- Il a déjà assez de devoir et d'obligation envers sa région
+- Il ne faut pas concentrer les mêmes personnes sur les roles importants. 
 
 Exemple : Je viens de jouer un Stark, je n'enchaîne pas avec un Arryn, je fais du roleplay banneret entre.
 
 De même, vous ne pouvez pas jouer ou vous marier avec la même personne deux fois d’affilée.
+
 
 # VII. Règles avancées
 
