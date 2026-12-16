@@ -226,3 +226,8 @@ Camper pour capturer des joueurs sans raison RP est interdit. Une embuscade bas�
 ## Accents
 
 Les accents hors univers de Game of Thrones sont interdits. Les accents naturels sont évidemment autorisés : ils font partie de la façon normale de parler de chacun.
+
+## Jugement des Septs
+
+Un règlement a été mis sur le jugement des septs, merci de le consulter : 
+https://docs.google.com/document/d/1gvKE7FFIyhE4LH7GOTjwVhnbrGDm5SPd7sNVw8lg6wI/edit?usp=sharing
