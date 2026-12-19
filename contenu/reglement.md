@@ -230,6 +230,7 @@ Les accents hors univers de Game of Thrones sont interdits. Les accents naturels
 ## Jugement des Septs
 
 Un règlement a été mis sur le jugement des septs, merci de le consulter : 
+
 https://docs.google.com/document/d/1gvKE7FFIyhE4LH7GOTjwVhnbrGDm5SPd7sNVw8lg6wI/edit?usp=sharing
 
 ## Règlement en cas de guerre
