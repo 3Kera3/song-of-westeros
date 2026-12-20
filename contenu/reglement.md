@@ -151,10 +151,10 @@ Cette exception reste soumise à certaines conditions :
 
 ## RP enfant
 
-Âge minimum : 10 ans. Avant 14 ans :
+Âge minimum : 10 ans. Avant 15 ans (Donc à partir du PM Adulte.) :
 
-- ✕ pas d'armes
-- ✕ pas de complots
+- ✕ pas de guerre.
+- ✕ pas de complots.
 
 Un enfant peut :
 
