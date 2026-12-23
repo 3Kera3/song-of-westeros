@@ -102,6 +102,8 @@ Vous ne pouvez donc pas :
 - ✕ attaquer un château vide
 - ✕ assassiner un seigneur sans témoins
 
+Voici un règlement qui explique comment briser le massrp :  https://docs.google.com/document/d/1ZliM1BzFb0PQAfW4NeQ7OnfPS4OKERayasB96hzos3U/edit?usp=sharing
+
 # V. Exploits et abus
 
 ## Use Bug
