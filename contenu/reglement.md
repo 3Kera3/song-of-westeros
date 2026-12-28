@@ -24,6 +24,7 @@ Le respect est obligatoire en jeu et hors jeu. Sont interdits :
 - ✕ propos sexistes
 - ✕ propos homophobes
 - ✕ harcèlement
+- ✕ propos politiques
 
 > ⚠ Les insultes RP sont autorisées uniquement si elles sont cohérentes avec le contexte.
 
