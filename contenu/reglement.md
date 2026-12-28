@@ -163,8 +163,11 @@ Un enfant peut :
 - ✔ jouer
 - ✔ apprendre
 - ✔ observer
+- ✔ Chevaucher à partir de 12 ans seul. 
 
 > ✕ Mais pas diriger une guerre.
+
+[Si vous êtes seul dans votre fief, nous vous autorisons exceptionnellement à rejoindre les lieux ou se déroule le roleplay.]
 
 ## Saut générationnel 
 
