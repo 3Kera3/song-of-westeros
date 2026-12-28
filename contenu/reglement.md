@@ -22,7 +22,8 @@ Le respect est obligatoire en jeu et hors jeu. Sont interdits :
 - ✕ insultes HRP
 - ✕ propos racistes
 - ✕ propos sexistes
-- ✕ propos homophobes
+- ✕ insultes liées à la religion.
+- ✕ propos lgbtphobe. 
 - ✕ harcèlement
 - ✕ propos politiques
 
