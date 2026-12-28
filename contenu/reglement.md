@@ -249,3 +249,9 @@ https://docs.google.com/document/d/17VEjJd8yQ-U-Hq3s-9ICFzAbLU7xqMLM4fP8_O4tDhM/
 Un règlement a été mis en place pour expliquer les RPK : 
 
 https://docs.google.com/document/d/1RNsBUYwD7P-Dlp6sGaSx2uXLLIvJyzEMpgn3-n2qO3U/edit?usp=sharing
+
+## Règlement Prise d'Otage
+
+Un règlement a été mis en place pour expliquer les prises d'otages : 
+
+https://docs.google.com/document/d/10PZpEbRBRyqHxOUB2Vjw0qlWHAD4BBaKOCBygXz2mOY/edit?tab=t.0
