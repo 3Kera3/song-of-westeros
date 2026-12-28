@@ -65,6 +65,10 @@ Votre personnage doit réagir au danger.
 
 > ✕ **Exemple interdit** : vous attaquez immédiatement alors que l'arme est déjà sur vous.
 
+## Limite d'horaire pour les scènes RP. 
+
+A partir de 00h00, il n'est plus possible de réaliser des scènes majeur (Exemple : RPK, Guerre, Coup d'Etat, etc...) 
+
 # III. Cohérence roleplay
 
 ## Powergaming
